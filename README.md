@@ -1,4 +1,4 @@
-# AQDSA
+# PQDSA
 
 主线为 DeepSeek-V2-Lite-DSA 的 16×1 和 32×1 单级 PQ 路由。27 层均使用 RoPE 后的 Indexer Key、Gaussian Effective Query、一阶二进制打分和直接 Top-2048。每组 256 个码字，每个权重保留符号和 8 位幅值。没有原始 Key 精排。
 

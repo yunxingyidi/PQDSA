@@ -1,0 +1,17 @@
+# Tested on Linux with Python 3.10 and PyTorch 2.9.0 (CUDA 12.8).
+# build.sh also needs /usr/local/cuda/bin/nvcc and a C++17 host compiler.
+torch==2.9.0
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==22.0.0
+
+# DeepSeek-V2-Lite-DSA model loading and tokenization
+transformers==4.57.1
+tokenizers==0.22.1
+safetensors==0.6.2
+
+# LongBench evaluation (official scoring scripts in data/longbench/official)
+jieba==0.42.1
+rouge==1.0.1
+fuzzywuzzy==0.18.0
+Levenshtein==0.27.4
