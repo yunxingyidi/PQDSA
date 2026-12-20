@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from aqdsa.report import pilot, table
+from pqdsa.report import pilot, table
 
 O = Path("results/e45")
 

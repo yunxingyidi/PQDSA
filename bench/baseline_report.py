@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from aqdsa.report import table
+from pqdsa.report import table
 
 O = Path("results/e43")
 raw = pd.concat(

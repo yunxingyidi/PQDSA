@@ -1,8 +1,8 @@
 import torch as t
 
-from aqdsa.methods.binary import bits
-from aqdsa.methods.pq import group_keys, nearest
-from aqdsa.runtime import device
+from pqdsa.methods.binary import bits
+from pqdsa.methods.pq import group_keys, nearest
+from pqdsa.runtime import device
 
 
 @t.no_grad()

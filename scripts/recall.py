@@ -2,7 +2,7 @@
 
 import argparse
 
-from aqdsa.methods.blocks import DEFAULT_BLOCK, Blocks
+from pqdsa.methods.blocks import DEFAULT_BLOCK, Blocks
 from scripts.options import add_layout
 
 
@@ -32,7 +32,7 @@ def main():
         folder = folder / args.topk
     folder.mkdir(parents=True, exist_ok=True)
     print("Output", folder)
-    from aqdsa.evaluation.recall import evaluate
+    from pqdsa.evaluation.recall import evaluate
 
     for i in args.layers:
         evaluate(i, folder, args.trained, layout, groups, args.topk)

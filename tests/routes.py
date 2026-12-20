@@ -2,12 +2,12 @@
 
 import torch as t
 
-from aqdsa.evaluation.data import examples
-from aqdsa.methods.blocks import BLOCK_SIZES, Blocks
-from aqdsa.methods.pq import codes
-from aqdsa.methods.scan import Scan
-from aqdsa.methods.topk import retrieve
-from aqdsa.weights import load_state
+from pqdsa.evaluation.data import examples
+from pqdsa.methods.blocks import BLOCK_SIZES, Blocks
+from pqdsa.methods.pq import codes
+from pqdsa.methods.scan import Scan
+from pqdsa.methods.topk import retrieve
+from pqdsa.weights import load_state
 from bench.longbench.direct import Direct
 
 

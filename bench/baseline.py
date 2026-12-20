@@ -7,12 +7,12 @@ from pathlib import Path
 import pandas as pd
 import torch as t
 
-from aqdsa.evaluation.data import LENGTHS, dataset
-from aqdsa.methods.pq import codes
-from aqdsa.methods.query import effective, native
-from aqdsa.methods.scan import P, Scan, extend
-from aqdsa.runtime import device
-from aqdsa.weights import load_state, params
+from pqdsa.evaluation.data import LENGTHS, dataset
+from pqdsa.methods.pq import codes
+from pqdsa.methods.query import effective, native
+from pqdsa.methods.scan import P, Scan, extend
+from pqdsa.runtime import device
+from pqdsa.weights import load_state, params
 
 O = Path("results/e43")
 

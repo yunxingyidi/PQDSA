@@ -1,7 +1,7 @@
 import torch as t
 
-from aqdsa.methods.blocks import Blocks
-from aqdsa.runtime import device
+from pqdsa.methods.blocks import Blocks
+from pqdsa.runtime import device
 
 
 def params(i):

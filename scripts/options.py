@@ -1,6 +1,6 @@
 """Common CLI settings. CUDA is only initialized after checking inputs."""
 
-from aqdsa.methods.blocks import BLOCK_SIZES, DEFAULT_BLOCK
+from pqdsa.methods.blocks import BLOCK_SIZES, DEFAULT_BLOCK
 
 
 def add_layout(parser, *, training=False):

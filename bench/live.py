@@ -7,8 +7,8 @@ from pathlib import Path
 import pandas as pd
 import torch as t
 
-from aqdsa.evaluation.data import examples
-from aqdsa.methods.pq import codes
+from pqdsa.evaluation.data import examples
+from pqdsa.methods.pq import codes
 from bench.longbench.direct import Direct
 
 O = Path("results/e43")

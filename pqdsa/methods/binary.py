@@ -2,7 +2,7 @@
 
 import torch as t
 
-from aqdsa.runtime import device
+from pqdsa.runtime import device
 
 bits = ((t.arange(256, device=device)[:, None] >> t.arange(8, device=device)) & 1).float()
 

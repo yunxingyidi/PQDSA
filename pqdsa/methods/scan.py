@@ -4,9 +4,9 @@ import ctypes as ct
 
 import torch as t
 
-from aqdsa.methods.binary import bits
-from aqdsa.methods.blocks import Blocks
-from aqdsa.runtime import device
+from pqdsa.methods.binary import bits
+from pqdsa.methods.blocks import Blocks
+from pqdsa.runtime import device
 
 P = ct.c_void_p
 lib = ct.CDLL("build/pq.so").pq_dispatch

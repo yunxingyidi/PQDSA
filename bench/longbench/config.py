@@ -2,7 +2,7 @@
 
 import os
 
-from aqdsa.methods.blocks import DEFAULT_BLOCK, Blocks
+from pqdsa.methods.blocks import DEFAULT_BLOCK, Blocks
 
 layout = Blocks(int(os.getenv("AQDSA_BLOCK", DEFAULT_BLOCK)))
 trained = os.getenv("AQDSA_TRAINED") == "1"

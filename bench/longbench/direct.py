@@ -1,11 +1,11 @@
 import torch as t
 
 import bench.longbench.stage as stage
-from aqdsa.methods.pq import encode_block
-from aqdsa.methods.query import effective
-from aqdsa.methods.scan import Scan
-from aqdsa.methods.topk import retrieve, stable_indices
-from aqdsa.weights import load_state, params
+from pqdsa.methods.pq import encode_block
+from pqdsa.methods.query import effective
+from pqdsa.methods.scan import Scan
+from pqdsa.methods.topk import retrieve, stable_indices
+from pqdsa.weights import load_state, params
 from bench.longbench import config
 
 

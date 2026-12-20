@@ -2,7 +2,7 @@
 
 import argparse
 
-from aqdsa.methods.blocks import Blocks
+from pqdsa.methods.blocks import Blocks
 from scripts.options import add_layout
 
 
@@ -16,7 +16,7 @@ def main():
         parser.error("layer must be 0..26")
     import torch
 
-    from aqdsa.training.trainer import fit
+    from pqdsa.training.trainer import fit
 
     layout = Blocks(args.block_size)
     print("Output", layout.train_dir(args.groups))

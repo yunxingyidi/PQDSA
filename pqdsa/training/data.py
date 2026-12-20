@@ -4,10 +4,10 @@ from pathlib import Path
 import numpy as np
 import torch as t
 
-from aqdsa.evaluation.data import read
-from aqdsa.methods.query import effective, native
-from aqdsa.runtime import device
-from aqdsa.weights import params
+from pqdsa.evaluation.data import read
+from pqdsa.methods.query import effective, native
+from pqdsa.runtime import device
+from pqdsa.weights import params
 
 src = Path("data/train16")
 

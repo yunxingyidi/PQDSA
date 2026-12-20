@@ -1,13 +1,13 @@
 import pandas as pd
 import torch as t
 
-from aqdsa.methods.binary import bits, score_codes, score_samples
-from aqdsa.methods.pq import codes, training_features
-from aqdsa.runtime import device
-from aqdsa.training.data import training_data
-from aqdsa.training.initialize import initialize
-from aqdsa.training.loss import routing_loss
-from aqdsa.training.sampling import LENS, samples
+from pqdsa.methods.binary import bits, score_codes, score_samples
+from pqdsa.methods.pq import codes, training_features
+from pqdsa.runtime import device
+from pqdsa.training.data import training_data
+from pqdsa.training.initialize import initialize
+from pqdsa.training.loss import routing_loss
+from pqdsa.training.sampling import LENS, samples
 
 
 def expand(v, n):

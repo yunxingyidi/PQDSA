@@ -4,7 +4,7 @@ import ctypes as ct
 
 import torch as t
 
-from aqdsa.methods.scan import P, ptr
+from pqdsa.methods.scan import P, ptr
 
 MODES = ("stable", "threshold", "progressive")
 K = 2048

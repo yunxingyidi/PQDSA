@@ -6,15 +6,15 @@ from pathlib import Path
 import pandas as pd
 import torch as t
 
-from aqdsa.evaluation.data import dataset
-from aqdsa.methods.pq import codes
-from aqdsa.methods.scan import Scan, extend
-from aqdsa.runtime import device
-from aqdsa.weights import params
+from pqdsa.evaluation.data import dataset
+from pqdsa.methods.pq import codes
+from pqdsa.methods.scan import Scan, extend
+from pqdsa.runtime import device
+from pqdsa.weights import params
 from bench.baseline import checks, state
 
 out45 = Path("results/e45")
-from aqdsa.methods.topk import ThresholdSelector
+from pqdsa.methods.topk import ThresholdSelector
 
 
 @t.no_grad()

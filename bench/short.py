@@ -1,8 +1,8 @@
 import pandas as pd
 import torch as t
 
-from aqdsa.evaluation.data import examples
-from aqdsa.weights import params
+from pqdsa.evaluation.data import examples
+from pqdsa.weights import params
 from bench.baseline import O, bench, checks
 
 if __name__ == "__main__":

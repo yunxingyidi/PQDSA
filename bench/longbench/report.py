@@ -4,7 +4,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from aqdsa.report import table
+from pqdsa.report import table
 from bench.longbench.config import layout, topk, trained
 from bench.longbench.metrics import metric, scorer
 from bench.longbench.run import O, read, sample, source, tasks

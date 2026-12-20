@@ -3,7 +3,7 @@
 import argparse
 import os
 
-from aqdsa.methods.blocks import DEFAULT_BLOCK, Blocks
+from pqdsa.methods.blocks import DEFAULT_BLOCK, Blocks
 from scripts.options import add_layout
 
 

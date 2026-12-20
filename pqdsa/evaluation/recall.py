@@ -1,14 +1,14 @@
 import pandas as pd
 import torch as t
 
-from aqdsa.evaluation.data import dataset
-from aqdsa.methods.blocks import Blocks
-from aqdsa.methods.pq import codes
-from aqdsa.methods.query import effective, native
-from aqdsa.methods.scan import Scan
-from aqdsa.methods.topk import ThresholdSelector
-from aqdsa.runtime import device
-from aqdsa.weights import load_state, params
+from pqdsa.evaluation.data import dataset
+from pqdsa.methods.blocks import Blocks
+from pqdsa.methods.pq import codes
+from pqdsa.methods.query import effective, native
+from pqdsa.methods.scan import Scan
+from pqdsa.methods.topk import ThresholdSelector
+from pqdsa.runtime import device
+from pqdsa.weights import load_state, params
 
 
 @t.no_grad()

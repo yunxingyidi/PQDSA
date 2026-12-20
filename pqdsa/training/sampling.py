@@ -1,6 +1,6 @@
 import torch as t
 
-from aqdsa.runtime import device
+from pqdsa.runtime import device
 
 LENS = [16384, 32768, 65536, 131072]
 
